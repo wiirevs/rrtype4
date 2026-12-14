@@ -14,7 +14,7 @@
   "toolchain": "WiiRevs",
   "project": "R4: Ridge Racer Type 4 for Wii",
   "approach": "The PlayStation's MIPS R3000 program and its overlays statically recompiled to C, with PsyQ library calls handled natively; the GPU's ordering tables drawn through a GX renderer with sub-pixel precision, the SPU, XA audio and MDEC movies in C",
-  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. Sideways Wii Remote, Nunchuk, Classic Controller and GameCube controller; 60 fps races; optional 16:9 widescreen, HD HUD, rumble and memory card saves.",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. One or two players (split screen); Sideways Wii Remote, Nunchuk, Classic Controller and GameCube controller; 60 fps one-player races; optional 16:9 widescreen, HD HUD, rumble and memory card saves.",
   "tags": ["namco", "racing", "wii"],
   "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
   "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],

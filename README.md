@@ -2,7 +2,7 @@
 
 R4: Ridge Racer Type 4 (Namco, 1999, PlayStation), ported to the Nintendo Wii by [WiiRevs](https://wiirevs.com).
 
-This is a native port, not an emulator: the game's own program runs as native Wii code, with races at 60 frames a second.
+This is a native port, not an emulator: the game's own program runs as native Wii code, with one-player races at 60 frames a second.
 
 ## Download
 
@@ -39,6 +39,8 @@ If the disc image is missing or isn't this game, the game says so when it starts
 In a race on a Classic, Pro or GameCube controller the right stick also accelerates (up) and brakes (down). For analog pedals on a Classic Controller's L and R, choose neGcon under Controls > Controller.
 
 HOME (Z+Start on the GameCube controller) opens the menu: controller, rumble, video, sound. Quit returns to the Homebrew Channel.
+
+For two players, choose VS battle for a split-screen race: player 2 is Wii Remote 2 or the GameCube controller in port 2.
 
 Memory card saves are kept in the game's folder.
 

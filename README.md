@@ -48,6 +48,10 @@ Memory card saves are kept in the game's folder.
 
 The zip includes high-resolution redraws of the race HUD by [Kuid0us](https://github.com/Kuid0us/T4HDHUD). They are used at 480p; turn them on or off under Video > HD HUD.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
